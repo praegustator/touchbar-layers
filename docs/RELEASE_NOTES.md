@@ -4,7 +4,7 @@ Codex and Claude limits on your MacBook's Touch Bar, plus Status, Apps, System C
 
 ```bash
 cd ~/Downloads
-curl -fLO https://github.com/Genesius001/touchbar-layers/releases/latest/download/touchbar-layers.zip
+curl -fLO https://github.com/praegustator/touchbar-layers/releases/latest/download/touchbar-layers.zip
 unzip -oq touchbar-layers.zip && cd touchbar-layers && ./scripts/install.sh
 ```
 

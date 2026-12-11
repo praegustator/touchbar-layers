@@ -23,11 +23,11 @@
 
 ```bash
 cd ~/Downloads
-curl -fLO https://github.com/Genesius001/touchbar-layers/releases/latest/download/touchbar-layers.zip
+curl -fLO https://github.com/praegustator/touchbar-layers/releases/latest/download/touchbar-layers.zip
 unzip -oq touchbar-layers.zip && cd touchbar-layers && ./scripts/install.sh
 ```
 
-Приложение подписано ad‑hoc, но не заверено Apple: если скачать архив браузером, macOS может не дать его запустить, поэтому скачивайте командой выше. Из исходников: `git clone https://github.com/Genesius001/touchbar-layers.git && cd touchbar-layers && ./scripts/install.sh`.
+Приложение подписано ad‑hoc, но не заверено Apple: если скачать архив браузером, macOS может не дать его запустить, поэтому скачивайте командой выше. Из исходников: `git clone https://github.com/praegustator/touchbar-layers.git && cd touchbar-layers && ./scripts/install.sh`.
 
 Повторный запуск обновляет программу и не трогает вашу раскладку `profiles.json` и настройки (`--reset-profiles` вернёт стандартную раскладку). Если появились новые кнопки Fn, их один раз включают вручную:
 Системные настройки → Основные → Объекты входа и расширения → Расширения → Быстрые действия → Touch Bar.

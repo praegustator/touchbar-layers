@@ -75,7 +75,7 @@ If there has never been any data the tile says `N/A`. It never pretends you have
 
 ```bash
 cd ~/Downloads
-curl -fLO https://github.com/Genesius001/touchbar-layers/releases/latest/download/touchbar-layers.zip
+curl -fLO https://github.com/praegustator/touchbar-layers/releases/latest/download/touchbar-layers.zip
 unzip -oq touchbar-layers.zip && cd touchbar-layers && ./scripts/install.sh
 ```
 
@@ -84,7 +84,7 @@ The prebuilt app is ad‑hoc signed but not notarized by Apple. Downloading with
 **From source:**
 
 ```bash
-git clone https://github.com/Genesius001/touchbar-layers.git
+git clone https://github.com/praegustator/touchbar-layers.git
 cd touchbar-layers
 ./scripts/install.sh
 ```
