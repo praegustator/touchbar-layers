@@ -63,7 +63,7 @@ If there has never been any data the tile says `N/A`. It never pretends you have
 
 ## Requirements
 
-- MacBook Pro with a Touch Bar and Apple Silicon (the build targets arm64), macOS 15 (developed and tested on 15.8 / M1).
+- MacBook Pro with a Touch Bar, Intel or Apple Silicon (the build is a universal binary), macOS 15 (developed and tested on 15.8 / M1).
 - Command Line Tools for Xcode (`xcode-select --install`): they provide `/usr/bin/python3`, and `swiftc` when you build from source.
 - Node.js 18+ (from nodejs.org, Homebrew, or anywhere on your `PATH`; or set `TBL_NODE=/path/to/node`).
 - For Codex limits: the ChatGPT desktop app or the `codex` CLI, signed in.
